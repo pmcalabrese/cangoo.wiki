@@ -1,6 +1,6 @@
-# Initial App Setup
-The idea is to first set up the UI without the Bluetooth connectivity. Once that is in place, then introduce the hardware device into the app and modify things accordingly.
+# UI Setup
+In the current barebones setup, we have a single screen where two separate buttons allow the users to connect to the game. On connection, a kangaroo representing each player appears on the screen. Each player is asked to input their name which will appear to the left of the screen and underneath the name, the jump count for the respective player will be updated.
 
-In the current barebones setup, we have a single screen where two separate buttons allow the users to connect to the game. On connection, a kangaroo representing each player appears on the screen. The screen should also have a START button which when clicked will initiate a timer. This will help in recording the time spent by each user in finishing the race.
+Once each player has input their name or accepted the default name, i.e. Player N (1 or 2), a START button will appear in the top centre of the screen. On pressing START, a "3, 2, 1, BEGIN" countdown will appear after which a TIMER will be displayed where previously the START button was. The TIMER will show the length of the game which in the first iteration will be 30 seconds.
 
-In the current version, I can try to control the kangaroo's movement by tapping a specific key on the keyboard instead of the bluetooth device. Later, the same functionality can be switched to the Bluetooth device.
+Each player's jump will result in the kangaroo moving a certain distance to the right of the screen. Towards, the right side of the screen, we will show a black and white checkered Finish Line similar to the ones we see in F1 races.
